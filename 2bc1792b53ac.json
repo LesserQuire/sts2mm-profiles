@@ -1,0 +1,124 @@
+{
+  "name": "AWAWAWA",
+  "game_version": null,
+  "created_by": "LesserQuire",
+  "mods": [
+    {
+      "name": "BaseLib",
+      "version": "v3.1.8",
+      "source": null,
+      "hash": "047b5088c81ffed28c54b5d5088150c73c36bac471505aaf6df7d976a27deaf3",
+      "files": [
+        "BaseLib/BaseLib.dll",
+        "BaseLib/BaseLib.json",
+        "BaseLib/BaseLib.pck"
+      ],
+      "folder_name": "BaseLib",
+      "mod_id": "BaseLib",
+      "enabled": true,
+      "bundle_url": "https://github.com/LesserQuire/sts2mm-profiles/releases/download/bundles/BaseLib_v3.1.8_8471560d.zip",
+      "bundle_sha256": "8471560db2b4d372bf91236c687a19a02e43912d5624be16f960581afd02992d"
+    },
+    {
+      "name": "Remilia",
+      "version": "v0.0.1",
+      "source": null,
+      "hash": "b2a62855822c653e178b8dcf04c6ea126b01132c7c3f829b5fecf5da88e2b904",
+      "files": [
+        "Remilia/Remilia.dll",
+        "Remilia/Remilia.json",
+        "Remilia/Remilia.pck"
+      ],
+      "folder_name": "Remilia",
+      "mod_id": "Remilia",
+      "enabled": true,
+      "bundle_url": "https://github.com/LesserQuire/sts2mm-profiles/releases/download/bundles/Remilia_v0.0.1_56ad2b15.zip",
+      "bundle_sha256": "56ad2b152ed49734f642e34f700a4b94a48cdd110e5c93092d68d1187c469d6f"
+    },
+    {
+      "name": "RemoveMultiplayerPlayerLimit",
+      "version": "0.1.7",
+      "source": null,
+      "hash": "b91ac9b59956d06e864a94c2fd04217eb5d8f4471688ebfe4069148e0f55c1fc",
+      "files": [
+        "RemoveMultiplayerPlayerLimit/config.ini",
+        "RemoveMultiplayerPlayerLimit/RemoveMultiplayerPlayerLimit.dll",
+        "RemoveMultiplayerPlayerLimit/RemoveMultiplayerPlayerLimit.json",
+        "RemoveMultiplayerPlayerLimit/RemoveMultiplayerPlayerLimit.pck"
+      ],
+      "folder_name": "RemoveMultiplayerPlayerLimit",
+      "mod_id": "RemoveMultiplayerPlayerLimit",
+      "enabled": true,
+      "bundle_url": "https://github.com/LesserQuire/sts2mm-profiles/releases/download/bundles/RemoveMultiplayerPlayerLimit_v0.1.7_5a070cf4.zip",
+      "bundle_sha256": "5a070cf42013fb22e4caa2196bfa3039bf66ddf4607fae5800e642d05f98fee4"
+    },
+    {
+      "name": "Unlock All",
+      "version": "0.1.0",
+      "source": null,
+      "hash": "91ce75fca9214dad489aaea68ebbd2fb93f3f9b3e0f173ee2a748807f585e567",
+      "files": [
+        "SlaytheSpire2.unlockAll/mod_manifest.json",
+        "SlaytheSpire2.unlockAll/UnlockAllMod.dll",
+        "SlaytheSpire2.unlockAll/UnlockAllMod.pck",
+        "SlaytheSpire2.unlockAll/UnlockAllMod.pdb"
+      ],
+      "folder_name": "SlaytheSpire2.unlockAll",
+      "mod_id": "UnlockAllMod",
+      "enabled": true,
+      "bundle_url": "https://github.com/LesserQuire/sts2mm-profiles/releases/download/bundles/Unlock_All_v0.1.0_b02524b7.zip",
+      "bundle_sha256": "b02524b7a9da5620a0d93f14ca676e48ccfb63ccb8598f3013e1ee0bc3953037"
+    },
+    {
+      "name": "十六夜咲夜",
+      "version": "1.8",
+      "source": null,
+      "hash": "6eaae3c775359b2e9c246e3159252feb7b1b29a40fa4ef5a5fc12c924fadac09",
+      "files": [
+        "Sts2ModSakuya/TH_Sakuya.dll",
+        "Sts2ModSakuya/TH_Sakuya.json",
+        "Sts2ModSakuya/TH_Sakuya.pck"
+      ],
+      "folder_name": "Sts2ModSakuya",
+      "mod_id": "TH_Sakuya",
+      "enabled": true,
+      "bundle_url": "https://github.com/LesserQuire/sts2mm-profiles/releases/download/bundles/_v1.8_8aa71a15.zip",
+      "bundle_sha256": "8aa71a1525463cb071e859fa29110d4ae0bb2aba819487c8df7ee0036f624db3"
+    },
+    {
+      "name": "帕秋莉库",
+      "version": "1.6",
+      "source": null,
+      "hash": "6a7697ca71ecd546d39d32c44c3a077036179e55e57e901753aa66d12b40f8d9",
+      "files": [
+        "Patchoulib/Patchoulib.dll",
+        "Patchoulib/Patchoulib.json",
+        "Patchoulib/Patchoulib.pck"
+      ],
+      "folder_name": "Patchoulib",
+      "mod_id": "Patchoulib",
+      "enabled": true,
+      "bundle_url": "https://github.com/LesserQuire/sts2mm-profiles/releases/download/bundles/_v1.6_fbe7d093.zip",
+      "bundle_sha256": "fbe7d0937c53d8c7b47fa4e3f18477c70d783c6da244be2d2da5e85d2bd553c8"
+    },
+    {
+      "name": "皮皮统计: Skada",
+      "version": "1.14.4",
+      "source": null,
+      "hash": "53967b68ed6f5cf1cbe3f7ad21f3ae1127eb4eb23386a2b51feb490487f8fadd",
+      "files": [
+        "DamageMeter/DamageMeter.dll",
+        "DamageMeter/DamageMeter.json",
+        "DamageMeter/DamageMeter.pck"
+      ],
+      "folder_name": "DamageMeter",
+      "mod_id": "DamageMeter",
+      "enabled": true,
+      "bundle_url": "https://github.com/LesserQuire/sts2mm-profiles/releases/download/bundles/__Skada_v1.14.4_0218c241.zip",
+      "bundle_sha256": "0218c2414afbd8ae731b3da7c875159036cbd315f8345e2a69aa41776e926279"
+    }
+  ],
+  "created_at": "2026-05-28T06:48:44.418794840Z",
+  "updated_at": "2026-05-28T07:08:36.002047667Z",
+  "public": false
+}
