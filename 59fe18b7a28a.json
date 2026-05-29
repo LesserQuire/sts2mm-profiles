@@ -1,0 +1,219 @@
+{
+  "name": "AWAWAWA",
+  "game_version": null,
+  "created_by": "LesserQuire",
+  "mods": [
+    {
+      "name": "BaseLib",
+      "version": "v3.1.8",
+      "source": null,
+      "hash": "047b5088c81ffed28c54b5d5088150c73c36bac471505aaf6df7d976a27deaf3",
+      "files": [
+        "BaseLib/BaseLib.dll",
+        "BaseLib/BaseLib.json",
+        "BaseLib/BaseLib.pck"
+      ],
+      "folder_name": "BaseLib",
+      "mod_id": "BaseLib",
+      "enabled": true,
+      "bundle_url": "https://github.com/LesserQuire/sts2mm-profiles/releases/download/bundles/BaseLib_v3.1.8_43e61b01.zip",
+      "bundle_sha256": "43e61b01b929342a5e63f97ece24a54e834aee858a3bfb09d8ad15edd4f6b973"
+    },
+    {
+      "name": "Calypso'sHappyHour / 卡里普索的欢乐时光",
+      "version": "v1.1.3",
+      "source": null,
+      "hash": "e69f6612d2c349a9d4d8eb42b23772b03d95b8d9bae7defe6a1317ea3c8bd3e1",
+      "files": [
+        "CalypsosHappyHour/CalypsosHappyHour.dll",
+        "CalypsosHappyHour/CalypsosHappyHour.json",
+        "CalypsosHappyHour/CalypsosHappyHour.pck",
+        "CalypsosHappyHour/card_weights.cfg"
+      ],
+      "folder_name": "CalypsosHappyHour",
+      "mod_id": "CalypsosHappyHour",
+      "enabled": true,
+      "bundle_url": "https://github.com/LesserQuire/sts2mm-profiles/releases/download/bundles/Calypso.sHappyHour___._v1.1.3_ec6958f1.zip",
+      "bundle_sha256": "ec6958f164f35d9d717b5ead0485459d527315afb53700fcf7f76f59a6057989"
+    },
+    {
+      "name": "Ines Silent",
+      "version": "v1.0.2",
+      "source": null,
+      "hash": "f947228ebeb8107b1607595967b3de928691f73e95172dfeac10f685ca0e1188",
+      "files": [
+        "InesSilent/InesSilent.pck",
+        "InesSilent/InesSilent.json",
+        "InesSilent/InesSilent.dll"
+      ],
+      "folder_name": "InesSilent",
+      "mod_id": "InesSilent",
+      "enabled": true,
+      "bundle_url": "https://github.com/LesserQuire/sts2mm-profiles/releases/download/bundles/Ines_Silent_v1.0.2_bb9d5dab.zip",
+      "bundle_sha256": "bb9d5dab31d808b431c13cb120a4862cdcc216e4da7ce6d5a1a3edcfd3a6280e"
+    },
+    {
+      "name": "Limbus Core",
+      "version": "v1.0.2",
+      "source": null,
+      "hash": "9b075b2d376cea1462d7d9ff8ce7f248dafa199665df2aa21d41857e3d3f7e00",
+      "files": [
+        "LimbusCore/LimbusCore.dll",
+        "LimbusCore/LimbusCore.pck",
+        "LimbusCore/LimbusCore.json"
+      ],
+      "folder_name": "LimbusCore",
+      "mod_id": "LimbusCore",
+      "enabled": true,
+      "bundle_url": "https://github.com/LesserQuire/sts2mm-profiles/releases/download/bundles/Limbus_Core_v1.0.2_c0739768.zip",
+      "bundle_sha256": "c0739768f4cb3e3c4ece9bc9daf40173f681353a09bf02310e12036f6c974cd6"
+    },
+    {
+      "name": "Remilia",
+      "version": "v0.0.1",
+      "source": null,
+      "hash": "b2a62855822c653e178b8dcf04c6ea126b01132c7c3f829b5fecf5da88e2b904",
+      "files": [
+        "Remilia/Remilia.dll",
+        "Remilia/Remilia.json",
+        "Remilia/Remilia.pck"
+      ],
+      "folder_name": "Remilia",
+      "mod_id": "Remilia",
+      "enabled": true,
+      "bundle_url": "https://github.com/LesserQuire/sts2mm-profiles/releases/download/bundles/Remilia_v0.0.1_6345de84.zip",
+      "bundle_sha256": "6345de84c1ffc7eb91977515612f116fbea79aab04f025cfb46f9bea97b961bb"
+    },
+    {
+      "name": "RemoveMultiplayerPlayerLimit",
+      "version": "0.1.7",
+      "source": null,
+      "hash": "b91ac9b59956d06e864a94c2fd04217eb5d8f4471688ebfe4069148e0f55c1fc",
+      "files": [
+        "RemoveMultiplayerPlayerLimit/config.ini",
+        "RemoveMultiplayerPlayerLimit/RemoveMultiplayerPlayerLimit.dll",
+        "RemoveMultiplayerPlayerLimit/RemoveMultiplayerPlayerLimit.json",
+        "RemoveMultiplayerPlayerLimit/RemoveMultiplayerPlayerLimit.pck"
+      ],
+      "folder_name": "RemoveMultiplayerPlayerLimit",
+      "mod_id": "RemoveMultiplayerPlayerLimit",
+      "enabled": true,
+      "bundle_url": "https://github.com/LesserQuire/sts2mm-profiles/releases/download/bundles/RemoveMultiplayerPlayerLimit_v0.1.7_ae20600c.zip",
+      "bundle_sha256": "ae20600c6346bfd31ac6b29128c673603bcf0984c8e4816e1da4eb78bb475ee9"
+    },
+    {
+      "name": "Ryoshu",
+      "version": "0.3.2",
+      "source": null,
+      "hash": "ed50468d597c16f150f92432872359f9ddb83c5647fba92d1aa5844bd10d04a8",
+      "files": [
+        "Ryoshu/Ryoshu.dll",
+        "Ryoshu/Ryoshu.json",
+        "Ryoshu/Ryoshu.pck"
+      ],
+      "folder_name": "Ryoshu",
+      "mod_id": "Ryoshu",
+      "enabled": true,
+      "bundle_url": "https://github.com/LesserQuire/sts2mm-profiles/releases/download/bundles/Ryoshu_v0.3.2_41e5b559.zip",
+      "bundle_sha256": "41e5b5594e77f56d1e03d2b77ab6cfe4ba835491e75b58740b8bd978239fdd2c"
+    },
+    {
+      "name": "The Index Nursefather Yi Sang",
+      "version": "v1.0.2",
+      "source": null,
+      "hash": "6751dd5cf2bdb46a26fa080178e8451f0db8ae3b57d92d82690d97296667de8e",
+      "files": [
+        "RienSang/RienSang.dll",
+        "RienSang/RienSang.pck",
+        "RienSang/RienSang.json"
+      ],
+      "folder_name": "RienSang",
+      "mod_id": "RienSang",
+      "enabled": true,
+      "bundle_url": "https://github.com/LesserQuire/sts2mm-profiles/releases/download/bundles/The_Index_Nursefather_Yi_Sang_v1.0.2_fa992a39.zip",
+      "bundle_sha256": "fa992a3985208cfe29becf2b04975b0a4857887355c8c743d31fc6939e8e8c66"
+    },
+    {
+      "name": "Unlock All",
+      "version": "0.1.0",
+      "source": null,
+      "hash": "91ce75fca9214dad489aaea68ebbd2fb93f3f9b3e0f173ee2a748807f585e567",
+      "files": [
+        "SlaytheSpire2.unlockAll/mod_manifest.json",
+        "SlaytheSpire2.unlockAll/UnlockAllMod.dll",
+        "SlaytheSpire2.unlockAll/UnlockAllMod.pck",
+        "SlaytheSpire2.unlockAll/UnlockAllMod.pdb"
+      ],
+      "folder_name": "SlaytheSpire2.unlockAll",
+      "mod_id": "UnlockAllMod",
+      "enabled": true,
+      "bundle_url": "https://github.com/LesserQuire/sts2mm-profiles/releases/download/bundles/Unlock_All_v0.1.0_3e1c8a12.zip",
+      "bundle_sha256": "3e1c8a1237ea2d8e47a1e6a0cab58e35cd907ebbdb1c68eba3e111abb6f4a35a"
+    },
+    {
+      "name": "ZSproject",
+      "version": "unknown",
+      "source": null,
+      "hash": "1592610de03e890c2d3d80cc793571f26559784b244973ef2bd88aa2a301a7db",
+      "files": [
+        "ZSproject/ZSproject.dll",
+        "ZSproject/ZSproject.pck"
+      ],
+      "folder_name": "ZSproject",
+      "enabled": true,
+      "bundle_url": "https://github.com/LesserQuire/sts2mm-profiles/releases/download/bundles/ZSproject_vunknown_8c640079.zip",
+      "bundle_sha256": "8c6400796e8e381a626023d5e20f656a98c9c57c2529aae3a6d646e2b820016c"
+    },
+    {
+      "name": "十六夜咲夜",
+      "version": "1.8",
+      "source": null,
+      "hash": "6eaae3c775359b2e9c246e3159252feb7b1b29a40fa4ef5a5fc12c924fadac09",
+      "files": [
+        "Sts2ModSakuya/TH_Sakuya.dll",
+        "Sts2ModSakuya/TH_Sakuya.json",
+        "Sts2ModSakuya/TH_Sakuya.pck"
+      ],
+      "folder_name": "Sts2ModSakuya",
+      "mod_id": "TH_Sakuya",
+      "enabled": true,
+      "bundle_url": "https://github.com/LesserQuire/sts2mm-profiles/releases/download/bundles/_v1.8_e37ff5e5.zip",
+      "bundle_sha256": "e37ff5e526299934e6ea5f09919577faefca67389130f46963082b6119170aff"
+    },
+    {
+      "name": "帕秋莉库",
+      "version": "1.6",
+      "source": null,
+      "hash": "6a7697ca71ecd546d39d32c44c3a077036179e55e57e901753aa66d12b40f8d9",
+      "files": [
+        "Patchoulib/Patchoulib.dll",
+        "Patchoulib/Patchoulib.json",
+        "Patchoulib/Patchoulib.pck"
+      ],
+      "folder_name": "Patchoulib",
+      "mod_id": "Patchoulib",
+      "enabled": true,
+      "bundle_url": "https://github.com/LesserQuire/sts2mm-profiles/releases/download/bundles/_v1.6_3508e38b.zip",
+      "bundle_sha256": "3508e38b0ad037aa122c8408ee69bf56cd0b9069a4e4e808b78fdecff1465625"
+    },
+    {
+      "name": "皮皮统计: Skada",
+      "version": "1.14.4",
+      "source": null,
+      "hash": "53967b68ed6f5cf1cbe3f7ad21f3ae1127eb4eb23386a2b51feb490487f8fadd",
+      "files": [
+        "DamageMeter/DamageMeter.dll",
+        "DamageMeter/DamageMeter.json",
+        "DamageMeter/DamageMeter.pck"
+      ],
+      "folder_name": "DamageMeter",
+      "mod_id": "DamageMeter",
+      "enabled": true,
+      "bundle_url": "https://github.com/LesserQuire/sts2mm-profiles/releases/download/bundles/__Skada_v1.14.4_b14004f9.zip",
+      "bundle_sha256": "b14004f916579264739a3d1f8f49ddd052ef78ab685aee7cf678a0050bc89bc5"
+    }
+  ],
+  "created_at": "2026-05-28T06:48:44.418794840Z",
+  "updated_at": "2026-05-29T03:43:56.658664851Z",
+  "public": false
+}
